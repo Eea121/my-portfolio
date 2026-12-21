@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neurea — Case Study · Ebtehal Ayman</title>
+  <meta name="description"
+    content="Case study: Neurea, a mental-health ecosystem with a patient app, a therapist dashboard and an admin portal, designed by Ebtehal Ayman over 12 weeks.">
+  <meta name="author" content="Ebtehal Ayman">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Ebtehal Ayman">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Ebtehal Ayman">
+  <meta property="og:title" content="Neurea — Case Study · Ebtehal Ayman">
+  <meta property="og:description"
+    content="One ecosystem, three portals: the patient app, the therapist dashboard and the admin portal, designed over 12 weeks.">
+  <meta property="og:image" content="https://my-portfolio-mu-one-17.vercel.app/case/ecosystem.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Neurea — Case Study · Ebtehal Ayman">
+  <meta name="twitter:image" content="https://my-portfolio-mu-one-17.vercel.app/case/ecosystem.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #F7F5EF;
+      --surface: #FDFBF6;
+      --ink: #191715;
+      --ink-soft: #3D3A33;
+      --muted: #7A7466;
+      --violet: #6D28D9;
+      --violet-dark: #5B21B6;
+      --border: #E4DFD2;
+      --border-dark: #D5CEBC;
+      --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+    .prose { max-width: 720px; }
+
+    /* top bar */
+    .top {
+      border-bottom: 1px solid var(--border);
+      padding: 1.15rem 0;
+      background: var(--paper);
+    }
+    .top-inner { display: flex; justify-content: space-between; align-items: baseline; }
+    .logo {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .logo span { color: var(--violet); }
+    .back {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border-dark);
+      padding-bottom: 2px;
+    }
+    .back:hover { color: var(--violet); border-color: var(--violet); }
+
+    /* hero */
+    .cs-hero { padding: 5.5rem 0 3rem; }
+    .tag {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1.6rem;
+    }
+    .tag::before { content: ""; width: 26px; height: 1px; background: var(--violet); }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2.6rem, 5.6vw, 4.4rem);
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+      max-width: 15ch;
+    }
+    h1 em { font-style: italic; color: var(--violet); }
+
+    .lede {
+      margin-top: 1.8rem;
+      font-size: 1.12rem;
+      line-height: 1.75;
+      color: var(--ink-soft);
+      max-width: 62ch;
+      font-weight: 300;
+    }
+
+    /* meta strip */
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      margin-top: 3.4rem;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border);
+    }
+    .meta div { padding: 1.1rem 1.2rem 1.2rem 0; }
+    .meta div + div { padding-left: 1.2rem; border-left: 1px solid var(--border); }
+    .meta dt {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+    .meta dd { font-size: 0.92rem; color: var(--ink-soft); line-height: 1.5; }
+
+    /* body sections */
+    section.block { padding: 4.2rem 0 0; }
+    .block-head {
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.9rem;
+      margin-bottom: 1.8rem;
+    }
+    .num {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
+      color: var(--violet);
+    }
+    h2 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+    }
+    h2 em { font-style: italic; color: var(--violet); }
+    p + p { margin-top: 1rem; }
+    .prose p { color: var(--ink-soft); font-size: 1rem; line-height: 1.8; }
+    .prose strong { font-weight: 500; color: var(--ink); }
+
+    /* screen plates */
+    figure { margin-top: 2.4rem; }
+    .plate {
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      border-radius: 3px;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .plate img { width: 100%; height: auto; display: block; }
+    figcaption {
+      margin-top: 0.85rem;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* principles */
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin-top: 2.4rem;
+      border-top: 1px solid var(--border-dark);
+    }
+    .principles div {
+      padding: 1.4rem 1.4rem 1.4rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .principles div + div { padding-left: 1.4rem; border-left: 1px solid var(--border); }
+    .principles h3 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 1.15rem;
+      margin-bottom: 0.4rem;
+    }
+    .principles p { font-size: 0.92rem; color: var(--ink-soft); line-height: 1.7; }
+
+    /* challenge -> answer pairs */
+    .pairs { margin-top: 2.4rem; border-top: 1px solid var(--border-dark); }
+    .pair {
+      display: grid;
+      grid-template-columns: 2.4rem minmax(0, 1fr) minmax(0, 1fr);
+      gap: 0 1.6rem;
+      align-items: start;
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .pair-num {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.14em;
+      color: var(--muted);
+      padding-top: 0.35rem;
+    }
+    .pair-tag {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.56rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.45rem;
+    }
+    .pair h3 {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: 1.06rem;
+      line-height: 1.35;
+      letter-spacing: -0.005em;
+      margin-bottom: 0.4rem;
+    }
+    .pair p { font-size: 0.92rem; line-height: 1.7; color: var(--ink-soft); }
+    .pair-a { padding-left: 1.6rem; border-left: 1px solid var(--border); }
+    .pair-a h3 { color: var(--violet); }
+
+    /* what got cut */
+    .cut { margin-top: 2.4rem; border-top: 1px solid var(--border-dark); }
+    .cut-row {
+      display: grid;
+      grid-template-columns: minmax(0, 13rem) minmax(0, 1fr);
+      gap: 1.6rem;
+      align-items: baseline;
+      padding: 1.3rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .cut-k {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--violet);
+      line-height: 1.8;
+    }
+    .cut-v { font-size: 0.94rem; line-height: 1.75; color: var(--ink-soft); }
+
+    /* footer */
+    .cs-foot {
+      margin-top: 5rem;
+      padding: 3rem 0 4.5rem;
+      border-top: 1px solid var(--border-dark);
+    }
+    .cs-foot h2 { font-size: 1.5rem; margin-bottom: 0.6rem; }
+    .cs-foot p { color: var(--muted); font-size: 0.95rem; max-width: 56ch; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.85rem 1.4rem;
+      border-radius: 2px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .btn:hover { background: var(--violet); border-color: var(--violet); }
+    .btn-outline { background: transparent; color: var(--ink); border-color: var(--border-dark); }
+    .btn-outline:hover { background: transparent; border-color: var(--ink); color: var(--violet); }
+
+    .note {
+      margin-top: 2.2rem;
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      letter-spacing: 0.08em;
+      line-height: 1.9;
+      color: var(--muted);
+      text-transform: uppercase;
+      max-width: 62ch;
+    }
+
+    @media (max-width: 760px) {
+      .wrap { padding: 0 22px; }
+      .cs-hero { padding: 3.2rem 0 2rem; }
+      .meta { grid-template-columns: 1fr 1fr; }
+      .meta div:nth-child(3) { padding-left: 0; border-left: 0; }
+      .meta div:nth-child(3), .meta div:nth-child(4) { border-top: 1px solid var(--border); }
+      .principles { grid-template-columns: 1fr; }
+      .principles div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--border); }
+      section.block { padding-top: 3.2rem; }
+      .pair { grid-template-columns: 2rem minmax(0, 1fr); gap: 0; padding: 1.3rem 0; }
+      .pair-a { grid-column: 2; padding-left: 0; border-left: 0; border-top: 1px solid var(--border); margin-top: 0.9rem; padding-top: 0.9rem; }
+      .cut-row { grid-template-columns: 1fr; gap: 0.35rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top">
+    <div class="wrap top-inner">
+      <a href="index.html" class="logo">Ebtehal<span>.</span></a>
+      <a href="index.html#projects" class="back">&larr; All work</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <header class="cs-hero">
+      <div class="tag">Case study &middot; Neurea</div>
+      <h1>Care that feels more <em>human</em>.</h1>
+      <p class="lede">Neurea is a dual-system healthcare SaaS built to bridge the gap between patients, therapists and
+        administration. Over a 12-week product design journey I led the end-to-end UI/UX architecture, starting from
+        the severe fragmentation in traditional mental healthcare.</p>
+
+      <dl class="meta">
+        <div>
+          <dt>Role</dt>
+          <dd>UX/UI designer &amp; front-end developer</dd>
+        </div>
+        <div>
+          <dt>Timeline</dt>
+          <dd>12 weeks</dd>
+        </div>
+        <div>
+          <dt>Scope</dt>
+          <dd>Patient app, therapist dashboard, admin portal</dd>
+        </div>
+        <div>
+          <dt>Year</dt>
+          <dd>2026</dd>
+        </div>
+      </dl>
+    </header>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">01</span>
+        <h2>The problem</h2>
+      </div>
+      <div class="prose">
+        <p>Mental healthcare is fragmented. The patient, the therapist and the administrator each sit in a different
+          system, and the information that should connect them stops at the edge of each one.</p>
+        <p>Neurea answers that with <strong>one ecosystem instead of three products</strong>: a private patient app, a
+          clinical dashboard for therapists, and an admin portal that keeps the whole system sound.</p>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">02</span>
+        <h2>One ecosystem, three portals</h2>
+      </div>
+      <div class="prose">
+        <p>Each portal carries a different job, so each was designed around a different primary task rather than a
+          shared template. What holds them together is one visual language, so a therapist and a patient recognise the
+          same product from opposite ends of it.</p>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="case/ecosystem.webp" alt="Neurea ecosystem: patient app, therapist portal and admin portal" loading="lazy">
+        </div>
+        <figcaption>Three portals, one unified journey &mdash; patient app, therapist portal, admin portal</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">03</span>
+        <h2>The patient app: a private space, always within reach</h2>
+      </div>
+      <div class="prose">
+        <p>The patient side is a mobile sanctuary rather than a form to fill in: a 24/7 AI companion for proactive
+          crisis intervention, mood tracking, and a route to a real therapist when the app is not enough.</p>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="case/patient-app.webp" alt="Neurea patient app screens: onboarding, support, scheduling and encrypted connection" loading="lazy">
+        </div>
+        <figcaption>Empathetic onboarding &middot; 24/7 proactive support &middot; frictionless scheduling &middot;
+          encrypted connection</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">04</span>
+        <h2>The therapist dashboard: clarity for better care</h2>
+      </div>
+      <div class="prose">
+        <p>A data-rich web clinical command centre: caseload management and vital KPIs in one view, so a therapist
+          reads the state of the day before opening a single patient record. The design target was less admin and more
+          presence in the session.</p>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="case/therapist-dashboard.webp" alt="Neurea therapist dashboard: caseload overview and KPI cards" loading="lazy">
+        </div>
+        <figcaption>Caseload management and vital KPI monitoring &mdash; less admin, more presence</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">05</span>
+        <h2>The admin portal: complex systems made simple</h2>
+      </div>
+      <div class="prose">
+        <p>The third portal is the least visible and the most load-bearing: moderation, system integrity and
+          security, designed so a small team can operate a large system without breaking it.</p>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="case/admin-portal.webp" alt="Neurea admin portal: overview and user management screens" loading="lazy">
+        </div>
+        <figcaption>Moderation, system integrity and security in one control centre</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">06</span>
+        <h2>Every problem, answered</h2>
+      </div>
+      <div class="prose">
+        <p>Each problem the research turned up is paired here with the decision that answered it, so the argument is
+          one to one rather than a list of features. The research included a survey of 150 people: doctors, students
+          and working professionals from different fields.</p>
+      </div>
+      <div class="pairs">
+        <div class="pair">
+          <span class="pair-num">01</span>
+          <div>
+            <span class="pair-tag">The problem</span>
+            <h3>Three audiences in three separate systems</h3>
+            <p>The patient, the therapist and the administrator each sat in a different tool, and the information that
+              should connect them stopped at the edge of each one.</p>
+          </div>
+          <div class="pair-a">
+            <span class="pair-tag">The answer</span>
+            <h3>One ecosystem, three portals</h3>
+            <p>A patient app, a therapist dashboard and an admin portal built on one visual language, so the handover
+              between roles became part of the design rather than an afterthought.</p>
+          </div>
+        </div>
+        <div class="pair">
+          <span class="pair-num">02</span>
+          <div>
+            <span class="pair-tag">The problem</span>
+            <h3>Support stopped between sessions</h3>
+            <p>Care happened in appointments, and everything that happened in between was invisible to the therapist
+              and unsupported for the patient.</p>
+          </div>
+          <div class="pair-a">
+            <span class="pair-tag">The answer</span>
+            <h3>A private space, always within reach</h3>
+            <p>A 24/7 AI companion for proactive crisis intervention, mood tracking, and a route to a real therapist
+              when the app is not enough.</p>
+          </div>
+        </div>
+        <div class="pair">
+          <span class="pair-num">03</span>
+          <div>
+            <span class="pair-tag">The problem</span>
+            <h3>Admin work took time from sessions</h3>
+            <p>A therapist had to open records one by one to know the state of the day, so caseload management competed
+              with the session itself.</p>
+          </div>
+          <div class="pair-a">
+            <span class="pair-tag">The answer</span>
+            <h3>Clarity before the first click</h3>
+            <p>Caseload management and vital KPIs in one view, so a therapist reads the state of the day before opening
+              a single patient record.</p>
+          </div>
+        </div>
+        <div class="pair">
+          <span class="pair-num">04</span>
+          <div>
+            <span class="pair-tag">The problem</span>
+            <h3>A small team operating a large system</h3>
+            <p>Moderation, system integrity and security are the least visible parts of a health platform and the ones
+              most likely to break it.</p>
+          </div>
+          <div class="pair-a">
+            <span class="pair-tag">The answer</span>
+            <h3>One control centre</h3>
+            <p>An admin portal built around moderation, system integrity and security, designed so a small team can
+              operate a large system without breaking it.</p>
+          </div>
+        </div>
+        <div class="pair">
+          <span class="pair-num">05</span>
+          <div>
+            <span class="pair-tag">The problem</span>
+            <h3>Three portals, two platforms, one product</h3>
+            <p>Without shared rules, three interfaces drift apart and stop reading as the same product from opposite
+              ends of it.</p>
+          </div>
+          <div class="pair-a">
+            <span class="pair-tag">The answer</span>
+            <h3>One atomic design system</h3>
+            <p>Type and colour defined once, components assembled from them, and accessibility treated as a constraint
+              on every screen rather than a pass at the end.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">07</span>
+        <h2>A design system built to scale</h2>
+      </div>
+      <div class="prose">
+        <p>Three portals and two platforms need one set of rules. The system was built on strict atomic principles:
+          type and colour defined once, components assembled from them, and accessibility treated as a constraint on
+          every screen rather than a pass at the end.</p>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="case/design-system.webp" alt="Neurea design system: typography, colour tokens and modular components" loading="lazy">
+        </div>
+        <figcaption>Clarity in every character &middot; calm, clinical and confident colour &middot; modular
+          architecture</figcaption>
+      </figure>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">08</span>
+        <h2>What it had to hold</h2>
+      </div>
+      <div class="prose">
+        <p>Three principles ran through all of it, and each one changed a design decision rather than staying a
+          statement on a slide.</p>
+      </div>
+      <div class="principles">
+        <div>
+          <h3>Ecosystems over apps</h3>
+          <p>Designing the handover between patient, therapist and admin was the work, not an afterthought to three
+            separate screens.</p>
+        </div>
+        <div>
+          <h3>Empathy in healthcare</h3>
+          <p>Clinical data is humanising when it is written in a person's own language and never reduced to a
+            statistic.</p>
+        </div>
+        <div>
+          <h3>Security as a design feature</h3>
+          <p>Privacy defaults and encrypted connections are part of the interface, not a layer behind it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block">
+      <div class="block-head">
+        <span class="num">09</span>
+        <h2>What got cut</h2>
+      </div>
+      <div class="prose">
+        <p>A graduation project is a deadline before it is a product. These are the constraints it ran under and what
+          each one decided for it, said plainly rather than left for the reader to guess.</p>
+      </div>
+      <div class="cut">
+        <div class="cut-row">
+          <span class="cut-k">One platform per role</span>
+          <p class="cut-v">The patient side is a mobile app; the therapist and admin sides are web dashboards. Nothing
+            was designed twice, so there is no desktop patient experience and no therapist mobile app.</p>
+        </div>
+        <div class="cut-row">
+          <span class="cut-k">No clinician inside the timeline</span>
+          <p class="cut-v">Safety and privacy were handled as design constraints, with encrypted connections and
+            privacy defaults built into the interface. None of the flows were clinically validated.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cs-foot">
+      <h2>See the whole thing</h2>
+      <p>The full visual case study, with the research phase and the complete screen set, lives on Behance. The
+        dashboard itself was built in React and Tailwind.</p>
+      <div class="links">
+        <!-- PROTOTYPE ACTION - single swap point.
+             When the live deployment is ready, change this href and the label
+             below it (and nowhere else on this page). -->
+        <a class="btn" id="prototype-link"
+          href="https://www.figma.com/design/76JCUgl6zjigrWJHq4DCJ1/Neurea-Mental-Health-Platform" target="_blank"
+          rel="noopener noreferrer">Open prototype</a>
+        <a class="btn btn-outline"
+          href="https://www.behance.net/gallery/258274791/Neurea-Mental-Health-Ecosystem-UIUX-Design"
+          target="_blank" rel="noopener noreferrer">Full case study on Behance</a>
+        <a class="btn btn-outline" href="index.html#projects">Back to all work</a>
+      </div>
+      <p class="note">The prototype opens in Figma for now. Screens on this page are drawn from the Neurea case
+        study published on Behance.</p>
+    </div>
+
+  </div>
+
+</body>
+
+</html>
