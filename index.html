@@ -6,7 +6,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ebtehal Ayman — UI/UX Designer</title>
   <meta name="description"
-    content="Portfolio of Ebtehal Ayman, bridging the gap between UI/UX Design and Front-End Development.">
+    content="Portfolio of Ebtehal Ayman, a UI/UX designer with over 3 years of experience designing mobile apps and web dashboards for mental health, education and home services.">
+  <meta name="author" content="Ebtehal Ayman">
+  <meta name="theme-color" content="#F7F5EF">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Ebtehal Ayman">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ebtehal Ayman">
+  <meta property="og:title" content="Ebtehal Ayman — UI/UX Designer">
+  <meta property="og:description"
+    content="UI/UX designer with over 3 years of experience in mobile apps and web dashboards across mental health, education and home services.">
+  <meta property="og:url" content="https://my-portfolio-mu-one-17.vercel.app/">
+  <meta property="og:image" content="https://my-portfolio-mu-one-17.vercel.app/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ebtehal Ayman, UI/UX designer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ebtehal Ayman — UI/UX Designer">
+  <meta name="twitter:description"
+    content="UI/UX designer with over 3 years of experience in mobile apps and web dashboards across mental health, education and home services.">
+  <meta name="twitter:image" content="https://my-portfolio-mu-one-17.vercel.app/og-image.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -240,8 +262,8 @@
 
     .nav-toggle {
       display: none;
-      width: 40px;
-      height: 40px;
+      width: 44px;
+      height: 44px;
       border-radius: 10px;
       border: 1px solid var(--border);
       background: var(--surface);
@@ -826,6 +848,15 @@
       margin-bottom: 2rem;
     }
 
+    .p-result {
+      font-size: 0.95rem;
+      color: var(--dark);
+      line-height: 1.6;
+      border-left: 3px solid var(--violet);
+      padding-left: 1rem;
+      margin-bottom: 2rem;
+    }
+
     .p-actions {
       display: flex;
       gap: 1rem;
@@ -875,6 +906,8 @@
       flex-shrink: 0;
     }
 
+    .edu-icon--crest { background: none; border-radius: 0; width: 72px; height: 72px; padding: 0; }
+    .edu-icon--crest img { width: 72px; height: 72px; object-fit: contain; display: block; }
     .edu-details h3 {
       font-family: var(--font-display);
       font-size: clamp(1.3rem, 2vw, 1.6rem);
@@ -1178,7 +1211,7 @@
         top: var(--nav-height);
         left: 0;
         right: 0;
-        background: rgba(255, 255, 255, 0.97);
+        background: var(--surface);
         backdrop-filter: blur(12px);
         -webkit-backdrop-filter: blur(12px);
         flex-direction: column;
@@ -1325,6 +1358,518 @@
       }
     }
   </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+/* ============================================================
+   Art direction pass — warm paper, editorial type, one accent
+   Overrides only; structure and content untouched.
+   ============================================================ */
+
+:root {
+  --paper: #F7F5EF;
+  --surface: #FDFBF6;
+  --ink: #191715;
+  --ink-soft: #3D3A33;
+  --muted: #7A7466;
+
+  --bg: var(--paper);
+  --black: var(--ink);
+  --dark: var(--ink);
+  --white: #FFFFFF;
+  --gray: var(--ink-soft);
+  --gray-light: var(--muted);
+  --violet: #6D28D9;
+  --violet-dark: #5B21B6;
+  --violet-light: #F1ECFB;
+  --border: #E4DFD2;
+  --border-dark: #D5CEBC;
+
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+html { scroll-padding-top: 96px; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: 0.002em;
+}
+
+body::before { opacity: 0.015; }
+
+.wrap { max-width: 1180px; padding: 0 40px; }
+
+section { padding: 7rem 0; }
+#about, #skills, #experience, #projects, #education { background: var(--paper); }
+#about { padding-bottom: 7rem; }
+#skills { padding-top: 7rem; }
+section + section { border-top: 1px solid var(--border); }
+#home { border-top: 0; }
+
+/* ---------- nav ---------- */
+nav { background: rgba(247, 245, 239, 0.82); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; }
+nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--border); box-shadow: none; }
+
+
+.nav-logo {
+  gap: 0;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 1.55rem;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+.logo-dot { color: var(--violet); }
+
+.nav-links { gap: 2.2rem; }
+.nav-links a {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.13em;
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+.nav-links a:hover, .nav-links a.active { color: var(--violet); }
+
+.nav-toggle { width: 44px; height: 44px; border-radius: 2px; border-color: var(--border-dark); background: transparent; }
+.nav-toggle span { background: var(--ink); }
+.nav-links.open { background: var(--paper); border-bottom: 1px solid var(--border); box-shadow: none; }
+
+/* ---------- type ---------- */
+.s-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  color: var(--violet);
+  font-weight: 500;
+}
+.s-tag::before { width: 26px; height: 1px; background: var(--violet); }
+
+.s-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.3rem, 4.4vw, 3.5rem);
+  line-height: 1.06;
+  letter-spacing: -0.018em;
+  margin-bottom: 1.6rem;
+  color: var(--ink);
+}
+.s-title em { font-style: italic; color: var(--violet); }
+
+.s-intro {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+  max-width: 54ch;
+  font-weight: 300;
+}
+
+/* ---------- hero ---------- */
+.h-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1.4rem;
+}
+.h-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.022em;
+  margin-bottom: 1.6rem;
+}
+.h-title span { color: var(--violet); font-style: italic; }
+.h-desc {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink-soft);
+  max-width: 48ch;
+  font-weight: 300;
+  margin-bottom: 2.4rem;
+}
+.h-desc strong { font-weight: 500; color: var(--ink); }
+
+.hero-image-wrap { border-radius: 3px; }
+
+/* ---------- buttons ---------- */
+.btn {
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 1rem 1.7rem;
+}
+.btn-primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn-primary:hover { background: var(--violet); border-color: var(--violet); transform: none; box-shadow: none; }
+.btn-outline { background: transparent; border-color: var(--border-dark); color: var(--ink); }
+.btn-outline:hover { background: transparent; border-color: var(--ink); transform: none; }
+
+/* ---------- about ---------- */
+.bento-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 2.2rem;
+}
+.bento-card:hover { transform: none; box-shadow: none; border-color: var(--border-dark); }
+.b-main h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.7rem;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+  margin-bottom: 1.1rem;
+}
+.b-main p { color: var(--ink-soft); font-size: 0.97rem; line-height: 1.75; }
+.b-main ul li { font-size: 0.95rem; color: var(--ink-soft); }
+.b-main ul li i { color: var(--violet); }
+.b-stat { background: var(--ink); border-color: var(--ink); }
+.b-stat-num { font-family: var(--font-display); font-weight: 400; font-size: 4.2rem; line-height: 0.9; }
+.b-stat p { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(247,245,239,0.7); }
+.b-edu h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.3rem; }
+.b-edu p { color: var(--ink-soft); }
+
+/* ---------- skills: design-system section ---------- */
+#skills { padding-top: 7rem; }
+.sys-head { max-width: 66ch; }
+.sys-tiers { margin-top: 4rem; border-top: 1px solid var(--border-dark); }
+.sys-tier {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 0.95fr) minmax(0, 1.45fr);
+  gap: 2.5rem;
+  padding: 2.3rem 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+.sys-num {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  padding-top: 0.45rem;
+}
+.sys-name h3 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.55rem;
+  line-height: 1.25;
+  letter-spacing: -0.012em;
+  margin-bottom: 0.5rem;
+}
+.sys-name p { font-size: 0.94rem; line-height: 1.7; color: var(--ink-soft); max-width: 40ch; font-weight: 300; }
+.sys-items ul { list-style: none; columns: 2; column-gap: 2.5rem; }
+.sys-items li { font-size: 0.97rem; line-height: 1.95; color: var(--ink-soft); font-weight: 300; break-inside: avoid; }
+.sys-stack {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 0.95fr) minmax(0, 1.45fr);
+  gap: 2.5rem;
+  align-items: baseline;
+  padding: 2.3rem 0;
+}
+.sys-stack-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--violet);
+  padding-top: 0.35rem;
+}
+.sys-stack-line {
+  grid-column: 2 / -1;
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  line-height: 1.95;
+  color: var(--ink-soft);
+}
+
+/* ---------- experience ---------- */
+.tl-heading { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
+.tl-item { padding-bottom: 2.6rem; margin-bottom: 2.6rem; border-bottom: 1px solid var(--border); }
+.tl-item:last-child { border-bottom: 0; }
+.tl-dot { background: var(--violet); box-shadow: 0 0 0 4px var(--paper); width: 7px; height: 7px; }
+.tl-date { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--violet); font-weight: 500; }
+.tl-title { font-family: var(--font-display); font-weight: 500; font-size: 1.3rem; letter-spacing: -0.01em; color: var(--ink); }
+.tl-org { font-size: 0.9rem; color: var(--muted); }
+.tl-desc { font-size: 0.95rem; line-height: 1.75; color: var(--ink-soft); font-weight: 300; }
+.tl-badge { font-family: var(--font-mono); font-size: 0.6rem; letter-spacing: 0.1em; text-transform: uppercase; border-radius: 2px; background: var(--violet-light); color: var(--violet-dark); border: 1px solid #E3D9F9; }
+.tl-badge--neutral { background: transparent; color: var(--muted); border-color: var(--border-dark); }
+
+/* ---------- projects ---------- */
+.project-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+}
+.project-card:hover { transform: none; box-shadow: none; border-color: var(--border-dark); }
+.p-visual { background: #F2EFE6; }
+.p-role { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.14em; color: var(--violet); }
+.p-meta { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem 1.5rem; margin-bottom: 1rem; }
+.p-meta .p-role { margin-bottom: 0; }
+.p-meta-link {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border-dark);
+  padding-bottom: 2px;
+}
+.p-meta-link:hover { color: var(--violet); border-color: var(--violet); }
+.p-title { font-family: var(--font-display); font-weight: 400; font-size: 2.1rem; letter-spacing: -0.015em; }
+.p-desc { color: var(--ink-soft); font-size: 0.97rem; line-height: 1.75; font-weight: 300; }
+.p-result { border-left: 2px solid var(--violet); color: var(--ink-soft); font-size: 0.94rem; }
+.p-result strong { font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--violet); font-weight: 500; }
+
+/* ---------- education ---------- */
+.edu-card { background: var(--surface); border: 1px solid var(--border); border-radius: 3px; }
+.edu-details h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; }
+.edu-details h4 { color: var(--ink-soft); font-weight: 400; }
+.edu-date { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; color: var(--muted); }
+
+/* ---------- contact + footer ---------- */
+#contact { background: var(--ink); color: var(--paper); }
+#contact .s-title, #contact .s-tag { color: var(--paper); }
+#contact .s-tag::before { background: var(--violet); }
+#contact .s-title em { color: #C4B5FD; }
+.c-form input, .c-form textarea { border-bottom-color: rgba(247, 245, 239, 0.25); color: var(--paper); font-family: var(--font-body); font-weight: 300; }
+.c-form input::placeholder, .c-form textarea::placeholder { color: rgba(247, 245, 239, 0.45); }
+.c-form input:focus, .c-form textarea:focus { border-bottom-color: #C4B5FD; }
+#contact .btn-primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+#contact .btn-primary:hover { background: var(--violet); color: var(--paper); border-color: var(--violet); }
+
+footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); color: rgba(247, 245, 239, 0.55); font-size: 0.78rem; }
+.footer-logo { font-family: var(--font-display); font-weight: 500; font-size: 1.4rem; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1000px) {
+  .sys-tier { grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 1fr); gap: 1.75rem; }
+  .sys-items ul { columns: 1; }
+  .sys-stack { grid-template-columns: 3rem minmax(0, 1fr); gap: 1.75rem; padding: 2rem 0; }
+  .sys-stack-line { font-size: 0.85rem; }
+}
+
+@media (max-width: 768px) {
+  section { padding: 5rem 0; }
+  .wrap { padding: 0 24px; }
+  #skills { padding-top: 5rem; }
+}
+
+@media (max-width: 600px) {
+  .wrap { padding: 0 20px; }
+  section { padding: 4.5rem 0; }
+  #skills { padding-top: 4.5rem; }
+  .sys-tier { display: block; padding: 1.9rem 0; }
+  .sys-num { padding: 0 0 0.7rem; }
+  .sys-name h3 { font-size: 1.35rem; }
+  .sys-name p { max-width: none; }
+  .sys-items { margin-top: 1rem; }
+  .sys-tiers { margin-top: 3rem; }
+  .sys-stack { display: block; padding: 1.9rem 0 0.4rem; }
+  .sys-stack-label { display: block; padding: 0 0 0.7rem; }
+  .sys-stack-line { font-size: 0.8rem; line-height: 2.05; }
+  .nav-logo { font-size: 1.35rem; }
+}
+
+
+.c-item, .contact-item, .footer-logo, .edu-date, .tl-badge, .pill, .c-chip { border-radius: 2px !important; }
+.footer-logo { font-family: var(--font-display); font-size: 1.05rem; letter-spacing: -0.01em; font-weight: 500; }
+.footer-logo span { color: inherit; }
+#contact { background: #14120F; }
+.c-item, .contact-item { background: #1D1A16; border: 1px solid #2A2620; }
+
+/* contact link rows: quiet hairline tiles, 2px */
+.c-link-btn { border-radius: 2px !important; background: #1C1916 !important; border: 1px solid #2C2822 !important; }
+.c-link-btn:hover { border-color: #4A443A !important; background: #211E19 !important; }
+#contact { background: #14120F; }
+
+/* ---------- availability chip ---------- */
+.avail-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  margin-top: 1.8rem;
+  padding: .55rem .9rem;
+  border: 1px solid var(--border-dark);
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: .63rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  background: transparent;
+}
+.avail-chip::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--violet);
+  flex: 0 0 auto;
+}
+
+/* ---------- project index ---------- */
+.p-index { margin-top: 4.5rem; }
+.p-index-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: .9rem;
+  border-bottom: 1px solid var(--border-dark);
+}
+.p-index-head span {
+  font-family: var(--font-mono);
+  font-size: .66rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.p-index-list { list-style: none; }
+.p-index-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 6.5rem) 4.5rem;
+  gap: 1.4rem;
+  align-items: baseline;
+  padding: 1.15rem .2rem;
+  border-bottom: 1px solid var(--border);
+}
+.p-index-title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.3rem;
+  letter-spacing: -.01em;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: var(--transition);
+}
+.p-index-item:hover .p-index-title { color: var(--violet); border-bottom-color: var(--violet); }
+.p-index-role {
+  font-family: var(--font-mono);
+  font-size: .64rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.p-index-year {
+  justify-self: end;
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  color: var(--violet);
+  white-space: nowrap;
+}
+.p-index-live {
+  justify-self: end;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-dark);
+}
+.p-index-live:hover { color: var(--violet); border-color: var(--violet); }
+
+/* ---------- recognition ---------- */
+.recog { margin-top: 2.6rem; padding-top: 1.2rem; border-top: 1px solid var(--border-dark); }
+.recog-head {
+  font-family: var(--font-mono);
+  font-size: .64rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .3rem;
+}
+.recog-list { list-style: none; }
+.recog-item {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1rem;
+  align-items: baseline;
+  padding: .9rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.recog-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.recog-name { font-family: var(--font-display); font-weight: 400; font-size: 1.08rem; color: var(--ink); }
+.recog-meta {
+  font-family: var(--font-mono);
+  font-size: .64rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .p-index-item { grid-template-columns: minmax(0, 1fr) auto; gap: .3rem 1rem; }
+  .p-index-title { grid-column: 1; grid-row: 1; }
+  .p-index-year { grid-column: 2; grid-row: 1; justify-self: end; }
+  .p-index-role { grid-column: 1; grid-row: 2; }
+  .p-index-live { grid-column: 1 / -1; grid-row: 3; justify-self: start; margin-top: .1rem; }
+  .recog-item { grid-template-columns: 1fr; gap: .3rem; }
+  .recog-meta { text-align: left; }
+}
+
+/* ---------- numbers band ---------- */
+.stats-band {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 3.4rem;
+  border-top: 1px solid var(--border-dark);
+  border-bottom: 1px solid var(--border);
+}
+.stat { padding: 1.45rem 1.6rem 1.5rem 0; }
+.stat + .stat { padding-left: 1.6rem; border-left: 1px solid var(--border); }
+.stat-num {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.3rem, 3.4vw, 3rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: .75rem;
+}
+.stat-unit { color: var(--violet); }
+.stat-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: .62rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  line-height: 1.9;
+  max-width: 26ch;
+}
+
+@media (max-width: 760px) {
+  .stats-band { grid-template-columns: 1fr; margin-top: 2.4rem; }
+  .stat { padding: 1.1rem 0; }
+  .stat + .stat { padding-left: 0; border-left: 0; border-top: 1px solid var(--border); }
+  .stat-num { font-size: 2.15rem; margin-bottom: .4rem; }
+  .stat-label { max-width: none; font-size: .56rem; letter-spacing: .1em; }
+  .p-meta { display: block; }
+  .p-meta-link { display: inline-block; margin-top: .55rem; }
+}
+
+  </style>
 </head>
 
 <body>
@@ -1337,7 +1882,7 @@
   <!-- Navbar -->
   <nav id="navbar">
     <div class="wrap nav-inner">
-      <a href="#home" class="nav-logo"><span>✦</span> Ebtehal</a>
+      <a href="#home" class="nav-logo">Ebtehal<span class="logo-dot">.</span></a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"
         aria-controls="nav-links">
         <span></span>
@@ -1359,22 +1904,39 @@
   <section id="home">
     <div class="wrap hero-layout">
       <div class="hero-left reveal">
-        <p class="h-subtitle">Hello, I am Ebtehal Ayman</p>
-        <h1 class="h-title">UI/UX Designer bridging the gap between <span>UX</span> and <span>Code</span>.</h1>
+        <p class="h-subtitle">Ebtehal Ayman · UI/UX Designer since 2023</p>
+        <h1 class="h-title">Clear interfaces for <span>complex</span> journeys.</h1>
         <p class="h-desc">
-          Dedicated UI/UX Designer with over 3 years of experience specializing in user-centered design, user research,
-          and creating intuitive digital products. I craft seamless, empathetic digital experiences using
-          <strong>Figma</strong>, and bring them to life with clean <strong>Front-End logic (React &amp; Tailwind)</strong>.
+          UI/UX Designer with over 3 years of experience designing mobile apps and web dashboards, with work spanning
+          mental health, education and home services. My Computer Science background and hands-on
+          <strong>React &amp; Tailwind</strong> experience connect design decisions with how products are actually
+          built.
         </p>
         <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Case Studies</a>
+          <a href="#projects" class="btn btn-primary">View Work</a>
           <a href="CV.pdf" download class="btn btn-outline">Download CV</a>
         </div>
+        <p class="avail-chip">Open to work</p>
       </div>
       <div class="hero-right reveal" style="transition-delay: 0.15s;">
         <div class="hero-image-wrap">
           <img src="22.jpg" alt="Ebtehal Ayman"
             onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop';">
+        </div>
+      </div>
+
+      <div class="stats-band reveal">
+        <div class="stat">
+          <span class="stat-num">90<span class="stat-unit">s</span></span>
+          <span class="stat-label">First-time booking, HomeFix</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">200<span class="stat-unit">+</span></span>
+          <span class="stat-label">Students mentored, GDGoC MUST</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100<span class="stat-unit">+</span></span>
+          <span class="stat-label">Design projects reviewed, GDGoC MUST</span>
         </div>
       </div>
     </div>
@@ -1388,11 +1950,13 @@
 
       <div class="bento-grid-about reveal">
         <div class="bento-card b-main">
-          <h3>The UX Lifecycle Expert</h3>
-          <p>I solve complex problems with empathetic, data-informed design. My Computer Science background means I
-            understand technical constraints, so my designs are realistic to build and my handoffs are smooth.</p>
-          <p style="margin-bottom: 1.5rem;">For two years I taught UI/UX at GDGoC, MUST, mentoring more than 200
-            students and reviewing 100+ projects. Teaching sharpened how I explain and defend design decisions.</p>
+          <h3>Design thinking, backed by technical understanding.</h3>
+          <p>I'm Ebtehal, a UI/UX designer and Computer Science graduate. I've been working in UI/UX since 2023
+            through teaching, internships and project work, focusing on mobile apps and web dashboards.</p>
+          <p style="margin-bottom: 1.5rem;">For Neurea, my graduation project, I designed the patient-mobile
+            experience and the therapist and admin dashboards, then implemented the web dashboard in React and Tailwind
+            CSS. Across two seasons teaching UI/UX at GDGoC, MUST, I mentored more than 200 students and reviewed 100+
+            projects, which shaped how I explain and defend design decisions.</p>
           <ul>
             <li><i class="fas fa-check"></i> User Research &amp; Information Architecture</li>
             <li><i class="fas fa-check"></i> High-Fidelity Prototyping</li>
@@ -1415,88 +1979,72 @@
   <!-- Skills Section -->
   <section id="skills">
     <div class="wrap">
-      <div class="s-tag reveal">Tech Stack</div>
-      <h2 class="s-title reveal">My <em>Arsenal</em>.</h2>
+      <div class="sys-head">
+        <div class="s-tag">System</div>
+        <h2 class="s-title">Skills, documented like a <em>system</em>.</h2>
+        <p class="s-intro">Neurea needed a design system, so I built one. This is the same structure applied to my own
+          work: what I design on, what I make, and how I move it forward across a project.</p>
+      </div>
 
-      <div class="skills-grid reveal">
-        <!-- Card 1: UI/UX Design -->
-        <div class="sk-card">
-          <div class="sk-header">
-            <div class="sk-icon"><i class="fas fa-palette"></i></div>
-            <h3>UI/UX Design</h3>
+      <div class="sys-tiers">
+        <div class="sys-tier">
+          <div class="sys-num">01</div>
+          <div class="sys-name">
+            <h3>What I design on</h3>
+            <p>The base layer everything else sits on: who the product is for, and the rules the interface follows.</p>
           </div>
-          <div class="sk-tags">
-            <span>Figma</span>
-            <span>Wireframing</span>
-            <span>High-Fidelity Prototyping</span>
-            <span>Design Systems</span>
-            <span>Typography</span>
-            <span>Interaction Design</span>
+          <div class="sys-items">
+            <ul>
+              <li>User research</li>
+              <li>Information architecture</li>
+              <li>Typography</li>
+              <li>Colour</li>
+              <li>Grid &amp; spacing</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Card 2: UX Research -->
-        <div class="sk-card">
-          <div class="sk-header">
-            <div class="sk-icon"><i class="fas fa-users"></i></div>
-            <h3>UX Research</h3>
+        <div class="sys-tier">
+          <div class="sys-num">02</div>
+          <div class="sys-name">
+            <h3>What I make</h3>
+            <p>From the first wireframe to the library a team builds from.</p>
           </div>
-          <div class="sk-tags">
-            <span>User Research</span>
-            <span>User Flows</span>
-            <span>Information Architecture</span>
-            <span>Design Thinking</span>
-            <span>Competitive Analysis</span>
-            <span>Usability Testing</span>
-          </div>
-        </div>
-
-        <!-- Card 3: Front-End Dev -->
-        <div class="sk-card">
-          <div class="sk-header">
-            <div class="sk-icon"><i class="fab fa-react"></i></div>
-            <h3>Front-End Dev</h3>
-          </div>
-          <div class="sk-tags">
-            <span>React.js</span>
-            <span>Tailwind CSS</span>
-            <span>JavaScript (ES6)</span>
-            <span>HTML5/CSS3</span>
-            <span>Bootstrap</span>
-            <span>Responsive Layouts</span>
+          <div class="sys-items">
+            <ul>
+              <li>Wireframes</li>
+              <li>High-fidelity UI</li>
+              <li>Interactive prototypes</li>
+              <li>The design system itself</li>
+              <li>Responsive layouts</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Card 4: Soft Skills -->
-        <div class="sk-card">
-          <div class="sk-header">
-            <div class="sk-icon"><i class="fas fa-lightbulb"></i></div>
-            <h3>Soft Skills</h3>
+        <div class="sys-tier">
+          <div class="sys-num">03</div>
+          <div class="sys-name">
+            <h3>How I work</h3>
+            <p>Teaching is where the rest gets tested. Two seasons as a UI/UX instructor at GDGoC, MUST: running
+              critique, mentoring 200+ students and reviewing 100+ projects.</p>
           </div>
-          <div class="sk-tags">
-            <span>Public Speaking</span>
-            <span>Agile Methodology</span>
-            <span>Project Management</span>
-            <span>Collaboration</span>
-            <span>Problem Solving</span>
-            <span>Communication</span>
+          <div class="sys-items">
+            <ul>
+              <li>Teaching &amp; mentoring</li>
+              <li>Collaboration</li>
+              <li>Communication with stakeholders</li>
+              <li>Design thinking</li>
+              <li>Documentation</li>
+              <li>Usability testing</li>
+            </ul>
           </div>
         </div>
+      </div>
 
-        <!-- Card 5: Programming -->
-        <div class="sk-card">
-          <div class="sk-header">
-            <div class="sk-icon"><i class="fas fa-code"></i></div>
-            <h3>Programming</h3>
-          </div>
-          <div class="sk-tags">
-            <span>C++</span>
-            <span>Python</span>
-            <span>SQL</span>
-            <span>OOP</span>
-            <span>Data Structures</span>
-            <span>Algorithms</span>
-          </div>
+        <div class="sys-stack">
+          <span class="sys-stack-label">Stack</span>
+          <p class="sys-stack-line">Figma · React · Tailwind CSS · JavaScript (ES6) · HTML5/CSS3 · Bootstrap · Python ·
+            SQL</p>
         </div>
       </div>
     </div>
@@ -1515,10 +2063,21 @@
           <div class="timeline">
             <div class="tl-item">
               <div class="tl-dot"></div>
-              <span class="tl-date">Aug 2026 - Sep 2026</span>
+              <span class="tl-date">Dec 2026 - Present</span>
+              <h4 class="tl-title">UI/UX Design Trainee</h4>
+              <div class="tl-org">Information Technology Institute (ITI) <span class="tl-badge">In progress</span></div>
+              <p class="tl-desc">Selected for the six-month UI/UX track at ITI, Egypt's national IT training institute.
+                The program is project-based: UX research, interaction design, design systems and prototyping, with
+                work reviewed by instructors and delivered against team briefs.</p>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <span class="tl-date">Jul 2026 - Oct 2026</span>
               <h4 class="tl-title">Freelance UI/UX Designer</h4>
               <div class="tl-org">Fahem (EdTech Startup) <span class="tl-badge tl-badge--neutral">Freelance</span></div>
-              <p class="tl-desc">Designed the end-to-end UI/UX architecture of a comprehensive educational platform. The
+              <p class="tl-desc">Three-month contract (Jul–Oct 2026). Designed the end-to-end UI/UX architecture of a
+                comprehensive educational platform. The
                 core challenge involved designing four distinct, interconnected portals tailored to the specific
                 functional and psychological needs of students, parents, teachers, and administrators, all while
                 maintaining a unified, premium design system.</p>
@@ -1539,8 +2098,8 @@
               <span class="tl-date">Sep 2023 - Jul 2026</span>
               <h4 class="tl-title">UI/UX Instructor &amp; Team Lead</h4>
               <div class="tl-org">GDGoC Camp, MUST <span class="tl-badge">2 Certificates</span></div>
-              <p class="tl-desc">Served as a core UI/UX Instructor for 2 years, mentoring +200 students in design thinking
-                and user research. Guided and evaluated +100 design projects, fostering an agile environment and promoting
+              <p class="tl-desc">Served as a core UI/UX Instructor across two seasons, mentoring +200 students in
+                design thinking and user research. Guided and evaluated +100 design projects, fostering an agile environment and promoting
                 best practices in accessibility and user flows.</p>
             </div>
 
@@ -1582,16 +2141,23 @@
 
             <div class="tl-item">
               <div class="tl-dot"></div>
-              <span class="tl-date">May 2024</span>
-              <h4 class="tl-title">Front-End Track Certificate</h4>
-              <div class="tl-org">GDGoC, Banha University</div>
+              <span class="tl-date">July 2025</span>
+              <h4 class="tl-title">Certified UI/UX Instructor</h4>
+              <div class="tl-org">GDGoC Camp, MUST <span class="tl-badge">2 Certificates</span></div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <span class="tl-date">March 2024</span>
+              <h4 class="tl-title">GDSC UI/UX Camp</h4>
+              <div class="tl-org">Google Developer Student Camp, MUST <span class="tl-badge">2 Certificates</span></div>
             </div>
 
             <div class="tl-item">
               <div class="tl-dot"></div>
               <span class="tl-date">January 2024</span>
-              <h4 class="tl-title">GDSC UI/UX Camp</h4>
-              <div class="tl-org">Google Developer Student Camp, MUST <span class="tl-badge">2 Certificates</span></div>
+              <h4 class="tl-title">Front-End Track Certificate</h4>
+              <div class="tl-org">GDGoC, Banha University</div>
             </div>
 
             <div class="tl-item">
@@ -1614,50 +2180,99 @@
 
       <div class="project-card reveal">
         <div class="p-visual">
-          <img src="Neurea Cover.png" alt="Neurea Dashboard" class="p-mockup" loading="lazy">
+          <img src="Neurea%20Cover.webp" alt="Neurea dashboard screens" class="p-mockup" loading="lazy">
         </div>
         <div class="p-info">
-          <div class="p-role">Lead UI/UX &amp; Front-End Dev</div>
-          <h3 class="p-title">Neurea Platform</h3>
-          <p class="p-desc">A comprehensive AI-driven mental health ecosystem. Spearheaded UX research prioritizing
-            empathy, before designing intuitive flows and robust web dashboards.</p>
+          <div class="p-meta">
+            <div class="p-role">Lead UI/UX Designer &amp; Front-End Developer · Graduation project</div>
+            <a class="p-meta-link" href="https://www.behance.net/gallery/258274791/Neurea-Mental-Health-Ecosystem-UIUX-Design"
+              target="_blank" rel="noopener noreferrer">Behance &nearr;</a>
+          </div>
+          <h3 class="p-title">Neurea</h3>
+          <p class="p-result"><strong>Result:</strong> Graded <em>Excellent</em> as my graduation project. Twelve
+            weeks of work covering the full interface design plus a web dashboard built in React and Tailwind CSS.</p>
+          <p class="p-desc">A mental-health platform serving patients, therapists and administrators, each with
+            different tasks and priorities. I designed separate patient-mobile and therapist/admin dashboard journeys,
+            connected by one shared design system.</p>
           <div class="p-actions">
+            <a href="neurea.html" class="btn btn-primary">Read Case Study</a>
             <a href="https://www.figma.com/design/76JCUgl6zjigrWJHq4DCJ1/Neurea-Mental-Health-Platform" target="_blank"
-              rel="noopener noreferrer" class="btn btn-outline">View Project in Figma</a>
+              rel="noopener noreferrer" class="btn btn-outline">Open Figma</a>
           </div>
         </div>
       </div>
 
       <div class="project-card reversed reveal">
-        <div class="p-visual" style="background: #E0F2FE;">
-          <img src="FAHEM Cover.png" alt="Fahem Tech App" class="p-mockup" loading="lazy">
+        <div class="p-visual" style="background: #FEF3C7;">
+          <img src="HomeFix%20Cover.webp" alt="HomeFix booking flow screens" class="p-mockup" loading="lazy">
         </div>
         <div class="p-info">
-          <div class="p-role">UI/UX Designer</div>
-          <h3 class="p-title">Fahem Tech</h3>
-          <p class="p-desc">Redesigned the educational platform interface to enhance the student learning journey.
-            Focused on clean typography, clear hierarchy, and reducing cognitive load.</p>
+          <div class="p-role">UI/UX Designer · Mobile app</div>
+          <h3 class="p-title">HomeFix</h3>
+          <p class="p-result"><strong>Result:</strong> In early usability testing, a first-time user completed the full
+            booking task in 90 seconds without help.</p>
+          <p class="p-desc">Booking home maintenance means finding the right service and arranging the details without
+            getting lost on the way. I compared direct booking with optional help, guided-first and search-first flows
+            to balance speed with guidance.</p>
           <div class="p-actions">
-            <a href="https://www.figma.com/design/KgIFNongAwZm9NOp2MDpQK/Fahem-Tech" target="_blank"
-              rel="noopener noreferrer" class="btn btn-outline">View Project in Figma</a>
+            <a href="https://www.behance.net/gallery/258259147/HomeFix-Home-Maintenance-App-Case-Study" target="_blank"
+              rel="noopener noreferrer" class="btn btn-primary">View on Behance</a>
+            <a href="https://www.figma.com/design/W0jmkoql91X3jxJ1IVF96C/HomeFix" target="_blank"
+              rel="noopener noreferrer" class="btn btn-outline">Open Figma</a>
           </div>
         </div>
       </div>
 
       <div class="project-card reveal">
-        <div class="p-visual" style="background: #FEF3C7;">
-          <img src="HomeFix Cover.png" alt="HomeFix Concept" class="p-mockup" loading="lazy">
+        <div class="p-visual" style="background: #E0F2FE;">
+          <img src="FAHEM%20Cover.webp" alt="FAHEM platform portals" class="p-mockup" loading="lazy">
         </div>
         <div class="p-info">
-          <div class="p-role">Product Designer</div>
-          <h3 class="p-title">HomeFix App</h3>
-          <p class="p-desc">A seamless mobile application connecting users with reliable home maintenance professionals.
-            Designed the complete end-to-end booking flow.</p>
+          <div class="p-role">UI/UX Designer · EdTech platform</div>
+          <h3 class="p-title">FAHEM</h3>
+          <p class="p-result"><strong>Result:</strong> The full UI/UX for all four portals: role-specific screens and
+            one shared visual language.</p>
+          <p class="p-desc">Students, parents, teachers and administrators all need different tools inside one education
+            platform. I organized it into four role-specific portals on a single design system, so navigation and
+            interface patterns stay consistent across all four.</p>
           <div class="p-actions">
-            <a href="https://www.figma.com/design/W0jmkoql91X3jxJ1IVF96C/HomeFix" target="_blank"
-              rel="noopener noreferrer" class="btn btn-outline">View Project in Figma</a>
+            <a href="https://www.behance.net/gallery/257271193/FAHEM-EdTech" target="_blank"
+              rel="noopener noreferrer" class="btn btn-primary">View on Behance</a>
+            <a href="https://www.figma.com/design/KgIFNongAwZm9NOp2MDpQK/Fahem-Tech" target="_blank"
+              rel="noopener noreferrer" class="btn btn-outline">Open Figma</a>
           </div>
         </div>
+      </div>
+
+      <div class="p-index reveal">
+        <div class="p-index-head">
+          <span>More work</span>
+          <span>03 projects</span>
+        </div>
+        <ul class="p-index-list">
+          <li class="p-index-item">
+            <a class="p-index-title" href="https://www.behance.net/gallery/257581491/Quarter-Truck-Logistics-App-UXUI-Case-Study"
+              target="_blank" rel="noopener noreferrer">Quarter Truck</a>
+            <span class="p-index-role">Logistics app &middot; UX/UI</span>
+            <span></span>
+            <span class="p-index-year">2026</span>
+          </li>
+          <li class="p-index-item">
+            <a class="p-index-title" href="https://www.behance.net/gallery/257272481/Restaurant-PLATE-UIUX-Design-Front-End-Development"
+              target="_blank" rel="noopener noreferrer">Restaurant PLATE</a>
+            <span class="p-index-role">Restaurant site &middot; UI/UX &amp; front-end</span>
+            <a class="p-index-live" href="https://restaurant-plate.vercel.app/" target="_blank"
+              rel="noopener noreferrer">Live site &nearr;</a>
+            <span class="p-index-year">2025</span>
+          </li>
+          <li class="p-index-item">
+            <a class="p-index-title" href="https://www.behance.net/gallery/257274287/MYBOOK-E-commerce-Bookstore-UIUX"
+              target="_blank" rel="noopener noreferrer">MYBOOK</a>
+            <span class="p-index-role">E-commerce bookstore &middot; UI/UX</span>
+            <span></span>
+            <span class="p-index-year">2024</span>
+          </li>
+        </ul>
       </div>
 
       <div class="behance-more reveal">
@@ -1676,7 +2291,7 @@
       <h2 class="s-title reveal"><em>Education</em>.</h2>
 
       <div class="edu-card reveal">
-        <div class="edu-icon"><i class="fas fa-university"></i></div>
+        <div class="edu-icon edu-icon--crest"><img src="must-crest.png" alt="MUST crest" width="72" height="72" loading="lazy" decoding="async"></div>
         <div class="edu-details">
           <h3>Misr University for Science and Technology (MUST)</h3>
           <h4>B.Sc. in Information Technology — Computer Science</h4>
@@ -1692,6 +2307,24 @@
           </div>
           <span class="edu-date">October 2022 – July 2026</span>
         </div>
+      </div>
+
+      <div class="recog reveal">
+        <div class="recog-head">Recognition</div>
+        <ul class="recog-list">
+          <li class="recog-item">
+            <span class="recog-name">ITI Trainee</span>
+            <span class="recog-meta">UI/UX track &middot; 2026/2027</span>
+          </li>
+          <li class="recog-item">
+            <span class="recog-name">UI/UX Instructor</span>
+            <span class="recog-meta">Two seasons &middot; 200+ students</span>
+          </li>
+          <li class="recog-item">
+            <span class="recog-name">Best Member</span>
+            <span class="recog-meta">GDGoC, MUST</span>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
@@ -1745,7 +2378,7 @@
   <!-- Footer -->
   <footer>
     <div class="wrap footer-inner">
-      <a href="#home" class="footer-logo"><span>✦</span> Ebtehal Ayman</a>
+      <a href="#home" class="footer-logo">Ebtehal Ayman<span class="logo-dot">.</span></a>
       <div>&copy; 2026 All rights reserved. Designed &amp; Built by Ebtehal.</div>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/ebtehal-alashkar-601a02274" target="_blank" rel="noopener noreferrer"
