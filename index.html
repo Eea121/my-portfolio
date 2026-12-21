@@ -312,25 +312,6 @@
     }
 
     /* Section Headers & Utilities */
-    .s-tag {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--violet);
-      text-transform: uppercase;
-      letter-spacing: 0.15em;
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1rem;
-      font-weight: 600;
-    }
-
-    .s-tag::before {
-      content: '';
-      width: 40px;
-      height: 2px;
-      background: var(--violet);
-    }
 
     .s-title {
       font-family: var(--font-display);
@@ -975,13 +956,8 @@
       color: var(--white);
     }
 
-    #contact .s-title,
-    #contact .s-tag {
+    #contact .s-title {
       color: var(--white);
-    }
-
-    #contact .s-tag::before {
-      background: var(--white);
     }
 
     .contact-grid {
@@ -1453,14 +1429,6 @@ nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--bo
 .nav-links.open { background: var(--paper); border-bottom: 1px solid var(--border); box-shadow: none; }
 
 /* ---------- type ---------- */
-.s-tag {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.18em;
-  color: var(--violet);
-  font-weight: 500;
-}
-.s-tag::before { width: 26px; height: 1px; background: var(--violet); }
 
 .s-title {
   font-family: var(--font-display);
@@ -1655,11 +1623,10 @@ nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--bo
 
 /* ---------- contact + footer ---------- */
 #contact { background: var(--ink); color: var(--paper); }
-#contact .s-title, #contact .s-tag { color: var(--paper); }
-#contact .s-tag::before { background: var(--violet); }
+#contact .s-title { color: var(--paper); }
 #contact .s-title em { color: #C4B5FD; }
 .c-form input, .c-form textarea { border-bottom-color: rgba(247, 245, 239, 0.25); color: var(--paper); font-family: var(--font-body); font-weight: 300; }
-.c-form input::placeholder, .c-form textarea::placeholder { color: rgba(247, 245, 239, 0.45); }
+.c-form input::placeholder, .c-form textarea::placeholder { color: rgba(247, 245, 239, 0.52); }
 .c-form input:focus, .c-form textarea:focus { border-bottom-color: #C4B5FD; }
 #contact .btn-primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 #contact .btn-primary:hover { background: var(--violet); color: var(--paper); border-color: var(--violet); }
@@ -1930,7 +1897,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
 :root[data-theme="dark"] .tl-badge--neutral { background: #2A2620; color: #CFC8B8; }
 :root[data-theme="dark"] #contact { background: #0E0C0A; color: #F3F0E7; }
 :root[data-theme="dark"] #contact .s-title,
-:root[data-theme="dark"] #contact .s-tag { color: #F3F0E7; }
 :root[data-theme="dark"] #contact .c-form input,
 :root[data-theme="dark"] #contact .c-form textarea { color: #F3F0E7; }
 :root[data-theme="dark"] #contact .btn-primary { background: #F3F0E7; color: #14120F; border-color: #F3F0E7; }
@@ -2027,7 +1993,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <!-- About Section -->
   <section id="about">
     <div class="wrap">
-      <div class="s-tag reveal">About Me</div>
       <h2 class="s-title reveal">Designing with <em>Purpose</em>.</h2>
 
       <div class="bento-grid-about reveal">
@@ -2062,7 +2027,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <section id="skills">
     <div class="wrap">
       <div class="sys-head">
-        <div class="s-tag">System</div>
         <h2 class="s-title">Skills, documented like a <em>system</em>.</h2>
         <p class="s-intro">Neurea needed a design system, so I built one. This is the same structure applied to my own
           work: what I design on, what I make, and how I move it forward across a project.</p>
@@ -2135,7 +2099,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <!-- Two-Column Experience & Certifications -->
   <section id="experience">
     <div class="wrap">
-      <div class="s-tag reveal">Journey</div>
       <h2 class="s-title reveal">Experience &amp; <em>Certifications</em>.</h2>
 
       <div class="timeline-container reveal">
@@ -2257,7 +2220,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <!-- Projects Section -->
   <section id="projects">
     <div class="wrap">
-      <div class="s-tag reveal">Portfolio</div>
       <h2 class="s-title reveal">Selected <em>Works</em>.</h2>
 
       <div class="project-card reveal">
@@ -2369,7 +2331,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <!-- Education Section -->
   <section id="education">
     <div class="wrap">
-      <div class="s-tag reveal">Academic</div>
       <h2 class="s-title reveal"><em>Education</em>.</h2>
 
       <div class="edu-card reveal">
@@ -2415,7 +2376,6 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   <section id="contact">
     <div class="wrap contact-grid">
       <div class="c-info reveal">
-        <div class="s-tag">Get In Touch</div>
         <h2 class="s-title">Let's build something <em>great</em>.</h2>
         <p>I'm currently open to new opportunities. Feel free to reach out via email, phone, or connect with me on
           social media.</p>
