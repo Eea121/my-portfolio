@@ -1566,8 +1566,25 @@ nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--bo
   color: var(--violet);
   padding-top: 0.35rem;
 }
-.sys-stack-line {
-  grid-column: 2 / -1;
+.stack-groups { grid-column: 2 / -1; }
+.stack-group {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 1.75rem;
+  align-items: baseline;
+  padding: 0.75rem 0;
+}
+.stack-group + .stack-group { border-top: 1px solid var(--border); }
+.stack-group:first-child { padding-top: 0; }
+.stack-group:last-child { padding-bottom: 0; }
+.stack-group dt {
+  font-family: var(--font-mono);
+  font-size: 0.71875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--violet);
+}
+.stack-group dd {
   font-family: var(--font-mono);
   font-size: 0.92rem;
   line-height: 1.95;
@@ -1614,6 +1631,8 @@ nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--bo
 .p-desc { color: var(--ink-soft); font-size: 0.97rem; line-height: 1.75; font-weight: 300; }
 .p-result { border-left: 2px solid var(--violet); color: var(--ink-soft); font-size: 0.94rem; }
 .p-result strong { font-family: var(--font-mono); font-size: 0.71875rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--violet); font-weight: 500; }
+.p-tools { font-family: var(--font-mono); font-size: 0.71875rem; letter-spacing: 0.1em; line-height: 1.9; color: var(--muted); margin-bottom: 1.7rem; }
+.p-tools span { color: var(--violet); text-transform: uppercase; letter-spacing: 0.14em; margin-right: 0.45rem; }
 
 /* ---------- education ---------- */
 .edu-card { background: var(--surface); border: 1px solid var(--border); border-radius: 3px; }
@@ -1639,7 +1658,8 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   .sys-tier { grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 1fr); gap: 1.75rem; }
   .sys-items ul { columns: 1; }
   .sys-stack { grid-template-columns: 3rem minmax(0, 1fr); gap: 1.75rem; padding: 2rem 0; }
-  .sys-stack-line { font-size: 0.85rem; }
+  .stack-group { grid-template-columns: 7rem minmax(0, 1fr); gap: 1.25rem; }
+  .stack-group dd { font-size: 0.85rem; }
 }
 
 @media (max-width: 768px) {
@@ -1659,8 +1679,11 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
   .sys-items { margin-top: 1rem; }
   .sys-tiers { margin-top: 3rem; }
   .sys-stack { display: block; padding: 1.9rem 0 0.4rem; }
-  .sys-stack-label { display: block; padding: 0 0 0.7rem; }
-  .sys-stack-line { font-size: 0.8rem; line-height: 2.05; }
+  .sys-stack-label { display: block; padding: 0 0 0.9rem; }
+  .stack-group { display: block; padding: 0.95rem 0; }
+  .stack-group:first-child { padding-top: 0; }
+  .stack-group dt { padding-bottom: 0.45rem; }
+  .stack-group dd { font-size: 0.8rem; line-height: 2.05; }
   .nav-logo { font-size: 1.35rem; }
 }
 
@@ -2089,8 +2112,20 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
 
         <div class="sys-stack">
           <span class="sys-stack-label">Stack</span>
-          <p class="sys-stack-line">Figma · React · Tailwind CSS · JavaScript (ES6) · HTML5/CSS3 · Bootstrap · Python ·
-            SQL</p>
+          <dl class="stack-groups">
+            <div class="stack-group">
+              <dt>Design</dt>
+              <dd>Figma · Photoshop · Illustrator · Canva · Notion</dd>
+            </div>
+            <div class="stack-group">
+              <dt>Front-end</dt>
+              <dd>React · Tailwind CSS · JavaScript (ES6) · HTML5/CSS3 · Bootstrap</dd>
+            </div>
+            <div class="stack-group">
+              <dt>Programming</dt>
+              <dd>Python · SQL · C++ · OOP · Data Structures</dd>
+            </div>
+          </dl>
         </div>
       </div>
     </div>
@@ -2238,6 +2273,7 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
           <p class="p-desc">A mental-health platform serving patients, therapists and administrators, each with
             different tasks and priorities. I designed separate patient-mobile and therapist/admin dashboard journeys,
             connected by one shared design system.</p>
+          <p class="p-tools"><span>Tools</span>Figma &middot; Notion &middot; Canva &middot; Photoshop &middot; Illustrator</p>
           <div class="p-actions">
             <a href="neurea.html" class="btn btn-primary">Read Case Study</a>
             <a href="https://www.figma.com/design/76JCUgl6zjigrWJHq4DCJ1/Neurea-Mental-Health-Platform" target="_blank"
