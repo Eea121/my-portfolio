@@ -446,21 +446,34 @@
       position: relative;
       width: 100%;
       max-width: 448px;
-      border-radius: 20px;
-      overflow: hidden;
-      aspect-ratio: 4 / 5;
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      aspect-ratio: 779 / 815;
+      isolation: isolate;
+    }
+
+    /* hard offset block behind the portrait: square corners, no blur.
+       2.9% of the image width to the right; the frame is 779/815 so the same
+       distance down is 2.9% x 1.046 = 3.03% of its height. */
+    .hero-image-wrap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: var(--ink);
+      transform: translate(2.9%, 3.03%);
+      transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.3, 1);
+      z-index: -1;
+    }
+
+    .hero-image-wrap:hover::before {
+      transform: translate(3.8%, 3.98%);
     }
 
     .hero-image-wrap img {
+      position: relative;
+      display: block;
       width: 100%;
       height: 100%;
       object-fit: cover;
-      transition: transform 0.7s;
-    }
-
-    .hero-image-wrap:hover img {
-      transform: scale(1.05);
+      border-radius: 0;
     }
 
     /* --- About Section --- */
@@ -1264,7 +1277,6 @@
 
       .hero-image-wrap {
         max-width: 100%;
-        border-radius: 16px;
       }
 
       .bento-grid-about,
@@ -1479,7 +1491,7 @@ nav.stuck { background: rgba(247, 245, 239, 0.94); border-bottom-color: var(--bo
 }
 .h-desc strong { font-weight: 500; color: var(--ink); }
 
-.hero-image-wrap { border-radius: 3px; }
+/* hero portrait: square corners, hard offset block (see .hero-image-wrap::before) */
 
 /* ---------- buttons ---------- */
 .btn {
@@ -1992,7 +2004,7 @@ footer { background: #131110; border-top: 1px solid rgba(247, 245, 239, 0.12); c
       </div>
       <div class="hero-right reveal" style="transition-delay: 0.15s;">
         <div class="hero-image-wrap">
-          <img src="22.jpg" alt="Ebtehal Ayman"
+          <img src="22-hero.jpg" alt="Ebtehal Ayman"
             onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop';">
         </div>
       </div>
